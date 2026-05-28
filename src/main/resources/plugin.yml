@@ -1,0 +1,6 @@
+name: AmethystMusic
+version: 1.0
+main: me.astronut.amythestmusic.AmethystMusicPlugin
+api-version: '26.1.2'
+author: Astronut
+description: Plays amethyst music through .midis!
